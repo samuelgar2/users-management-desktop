@@ -13,14 +13,18 @@ public final class Main {
 
   public static void main(final String[] args) {
     log.info("Starting Users Management System...");
+
     final DependencyContainer container = new DependencyContainer();
 
     try (final Scanner scanner = new Scanner(System.in)) {
       new UserManagementCli(
               container.userController(),
               container.personaController(),
-              new ConsoleIO(scanner, System.out))
-          .start();
+              container.ceaQueryPort(),
+              container.reportExportService(),
+              container.reportNotificationService(),
+              new ConsoleIO(scanner, System.out)
+      ).start();
     }
   }
 }
