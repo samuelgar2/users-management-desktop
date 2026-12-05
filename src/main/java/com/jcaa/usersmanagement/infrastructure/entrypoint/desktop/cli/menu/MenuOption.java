@@ -1,3 +1,4 @@
+
 package com.jcaa.usersmanagement.infrastructure.entrypoint.desktop.cli.menu;
 
 import java.util.Optional;
@@ -19,6 +20,13 @@ public enum MenuOption {
   LIST_PERSONAS(9, "List all personas"),
   UPDATE_PERSONA(10, "Update persona"),
   DELETE_PERSONA(11, "Delete persona"),
+
+  CEA_PERSONS_BY_SEX_AND_AGE(12, "CEA: Persons by sex and age range"),
+  CEA_PERSONS_BY_BIRTHPLACE(13, "CEA: Persons by birthplace"),
+  CEA_PERSONS_BY_MUNICIPALITY(14, "CEA: Persons by municipality"),
+  CEA_FAMILY_RELATIONSHIPS(15, "CEA: Family relationships"),
+  CEA_ADDRESS_HISTORY(16, "CEA: Address history by person"),
+
   EXIT(0, "Exit");
 
   private final int number;
